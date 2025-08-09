@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Pais, Cebolinha!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Feliz Dia dos Pais, Cebolinha!</h1>
+    </header>
+
+    <main>
+        <section id="mensagem">
+            <p>Pai, meu eterno Cebolinha! Hoje é o seu dia, e eu quero te agradecer por cada sorriso, cada ensinamento e cada aventura que vivemos juntos. Você é o melhor pai do mundo, mesmo com suas "trocas" de letras! Te amo muito!</p>
+        </section>
+
+        <section id="foto">
+            <img src="/WhatsApp Image 2025-08-09 at 20.47.21.jpeg" alt="Foto do Cebolinha (seu pai)">
+        </section>
+    </main>
+
+    <footer>
+        <button id="resgatar">Resgatar meu presente</button>
+        <br><button id="dica" style="display: center; margin-top: 1rem;">Ver Dica!</button>
+    </footer>
+
+    <script>
+        const resgatarBtn = document.getElementById('resgatar');
+        const dicaBtn = document.getElementById('dica');
+
+        resgatarBtn.addEventListener('click', function() {
+            alert('Para recolher seu prêmio, você deve encontrar as pistas que te levarão ao mesmo!');
+            dicaBtn.style.display = 'block'; // Mostra o botão "Ver Dica!"
+        });
+
+        dicaBtn.addEventListener('click', function() {
+            alert('Uau, quanto dinheiro guardado... É meu cofre...');
+        });
+    </script>
+</body>
+</html>
